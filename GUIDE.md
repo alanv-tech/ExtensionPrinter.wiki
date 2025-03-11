@@ -44,9 +44,6 @@ This guide provides step-by-step instructions on how to use **ExtPrint3r** to di
   ![](https://github.com/alanv-tech/ExtensionPrinter/blob/main/images/clicktheprinter.jpg) 
 - **Immediately press** `CTRL + TAB` to switch to the **Extensions page**.  
 - **Spam-click** the **“Allow Access to File URLs”** button.  
-
-> 📝 **Note:** Older Chromebooks may not support this feature, reducing its effectiveness.  
-
 - If your screen **freezes**, wait a few seconds. If your **computer crashes**, restart and retry from **Step 1**.  
 
 ### 6. Confirmation  
@@ -60,7 +57,8 @@ This guide provides step-by-step instructions on how to use **ExtPrint3r** to di
 
 ## 📌 Additional Notes  
 - If you encounter any issues, check the **troubleshooting section** or open a **GitHub issue**.  
-- **ExtPrint3r** is still actively being developed, so functionality may change over time.  
+- **ExtPrint3r** is still actively being developed, so functionality may change over time.
+- Try to have only *2* tabs open. The *instructions* and the *ExtPrint3r* tabs with all it's related tabs.
 
 ## Troubleshooting
 
