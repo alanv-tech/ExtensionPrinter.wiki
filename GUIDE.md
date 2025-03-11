@@ -1,48 +1,59 @@
-This is the official guide to the Extension Printer exploit.
+# 📌 Extension Printer Exploit Guide  
 
-START
-Use this to absolutely destroy the game blocker
-As always, please do not abuse this or bad things will happen
+## 🚀 Introduction  
 
-PREREQUISITES
-Minimal Internet Connection
-Securly Extension
+This guide provides step-by-step instructions on how to use **ExtPrint3r** to disable Securly.  
 
+> ⚠ **Disclaimer:** Misuse of this exploit may lead to unintended consequences. Proceed at your own risk.  
 
-STEPS
-Go to the main page at https://github.com/killsecurly/blobbyboi-extprint3r
-If you notice it gets blocked, use the [PDF bypass](https://docs.google.com/document/d/1ipVEwMWMlYIlroB21wu47xszCbj1pBZvbY36DERwTZw/edit?tab=t.q3jd0ry1230v#heading=h.olsp5um6qer5).
+---
 
+## ✅ Prerequisites  
 
-Scroll down until you see this:
+- **Minimal internet connection required**  
+- **Securly extension installed**  
 
+---
 
+## 🛠️ Steps  
 
-Click on the button circled in the photo (copy button), then paste it in your URL Bar at the top of the screen.
+### 1. Access the Main Page  
+- Visit the **[GitHub repository](https://github.com/killsecurly/blobbyboi-extprint3r)**.  
+- If the page is blocked, use the **[PDF Bypass](https://docs.google.com/document/d/1ipVEwMWMlYIlroB21wu47xszCbj1pBZvbY36DERwTZw/edit?tab=t.q3jd0ry1230v#heading=h.olsp5um6qer5)**.  
 
-	
+### 2. Copy the Exploit Code  
+- Scroll down until you see a section similar to this:  
+  *(Insert image for clarity)*  
+- Click the **copy button** (circled in the image).  
+- Paste the copied URL into your **browser’s address bar**.  
 
-It should take you to the site. Under “All Extensions”, look for “Securly (3rd ID)” and click on the “Disable” button
+### 3. Disable Securly  
+- The site will load a list of extensions. Under **“All Extensions”**, find **“Securly (3rd ID)”**.  
+- Click the **“Disable”** button.  
 
+### 4. Grant File Access  
+- A popup will appear with a **link**. Copy and paste it into your **browser’s address bar**.  
+- Once redirected, enable **“Allow access to file URLs”**.  
 
+### 5. Execute the Exploit  
+- Return to the **ExtPrint3r tab** and click on **“The Print3r”**.  
+- **Immediately press** `CTRL + TAB` to switch to the **Extensions page**.  
+- **Spam-click** the **“Allow Access to File URLs”** button.  
 
-A popup should appear that looks like this. Highlight the link and paste it into your URL bar. If you have trouble see step 3.
+> 📝 **Note:** Older Chromebooks may not support this feature, reducing its effectiveness.  
 
+- If your screen **freezes**, wait a few seconds. If your **computer crashes**, restart and retry from **Step 1**.  
 
+### 6. Confirmation  
+- If a popup appears stating **“Securly (3rd ID) has been killed successfully”**, congratulations!  
+- If a **print dialog** appears, simply click **“Cancel”**.  
 
-It should take you to a site like this. Click on “Allow access to file URLS”.
+> 🎉 **You have successfully disabled Securly!**  
+> ⚠ **Warning:** This method is still in development and may cause webpage loading issues or Chromebook crashes.  
 
-Make sure it is turned on.
+---
 
+## 📌 Additional Notes  
+- If you encounter any issues, check the **troubleshooting section** or open a **GitHub issue**.  
+- **ExtPrint3r** is still actively being developed, so functionality may change over time.  
 
-Now go back to your “ExtPrint3r” tab and click on “The Print3r”.
-
-Immediately press CTRL and TAB together to get to the extension page and spam click the “Allow Access to File URLS” button. To avoid problems, make sure you only have the doc tab and ext printer tab open.
-The screen may freeze for a few seconds. If your computer crashes, then go back to step 1.
-
-
-After the screen unfreezes, go back to the “ExtPrint3r” tab. If a popup appears saying “Securly (3rd ID) has been killed successfully”, congratulations!
-If you get a popup that asks you to print something, press “cancel”
-
-
-You have just disabled Securly. Please note that this method is pretty new and ExtPrint3r is still in heavy development. This may cause webpage loading issues or Chromebook crashes. Anyways, have fun! 😀👍
