@@ -1,4 +1,4 @@
-# 🛠️ How to Add Custom Extensions to ExtPrint3r
+# 🛠️ How to Add Custom Extensions to Extension Printer
 
 ## ⚠️ Warning  
 This guide is intended **only for advanced users**. If this method does **not** work for you, **do not** create an issue about it.  
