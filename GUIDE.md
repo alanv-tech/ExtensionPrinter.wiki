@@ -80,4 +80,4 @@ If you encounter any issues while using the exploit, try the following steps:
 
 ### Additional Help
 
-- If you're still having issues, feel free to submit an issue on our [GitHub page](https://github.com/killsecurly/blobbyboi-extprint3r).
+- If you're still having issues, feel free to submit an issue on our [GitHub page](https://github.com/alanv-tech/ExtensionPrinter).
