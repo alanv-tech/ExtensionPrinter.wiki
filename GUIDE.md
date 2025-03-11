@@ -58,7 +58,7 @@ This guide provides step-by-step instructions on how to use **ExtPrint3r** to di
 ## 📌 Additional Notes  
 - If you encounter any issues, check the **troubleshooting section** or open a **GitHub issue**.  
 - **ExtPrint3r** is still actively being developed, so functionality may change over time.
-Try to have only **2** tabs open: the **Instructions** tab and the **ExtPrint3r** tab, along with any related tabs from the **ExtPrint3r**.
+- Try to have only **2** tabs open: the **Instructions** tab and the **ExtPrint3r** tab, along with any related tabs from the **ExtPrint3r**.
 
 ## Troubleshooting
 
