@@ -37,6 +37,6 @@ This guide is intended **only for advanced users**. If this method does **not** 
 ---
 
 ## 📌 Step 4: Add the Custom Extension  
-1. Open settings and enable **Developer Mode**.  
+1. Locate settings in ExtPrint3r and enable **Developer Mode**.  
 2. Add a **temporary extension** using the web-accessible resource URL you found.  
 3. 🎉 **Success!** You have now added a custom extension to ExtPrint3r!  
