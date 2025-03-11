@@ -18,7 +18,7 @@ This guide provides step-by-step instructions on how to use **ExtPrint3r** to di
 ## 🛠️ Steps  
 
 ### 1. Access the Main Page  
-- Visit the **[GitHub repository](https://github.com/killsecurly/blobbyboi-extprint3r)**.  
+- Visit the **[GitHub repository](https://github.com/alanv-tech/ExtensionPrinter)**.  
 - If the page is blocked, use the **[PDF Bypass](https://docs.google.com/document/d/1ipVEwMWMlYIlroB21wu47xszCbj1pBZvbY36DERwTZw/edit?tab=t.q3jd0ry1230v#heading=h.olsp5um6qer5)**.  
 
 ### 2. Copy the Exploit Code  
